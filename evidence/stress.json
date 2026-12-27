@@ -1,0 +1,15 @@
+{
+  "seed": 1759,
+  "node": "v24.22.3",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "peakKiB": 131388,
+  "results": [
+    {
+      "ms": 471.8909689999999,
+      "rows": 120000,
+      "links": 276,
+      "gap": 0.013537448197519583,
+      "bytes": 2268550
+    }
+  ]
+}
