@@ -1,6 +1,6 @@
 # TillDrift
 
-[简体中文](#简体中文)
+[Open TillDrift](https://loaff123.github.io/tilldrift/) · [简体中文](#简体中文)
 
 Five coffees finish at exactly the same prices and volumes they started with. A chained price index still ends at **88.54** on a base of 100. Which promotion left the largest mark?
 
