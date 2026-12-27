@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>TillDrift · Price index audit</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#163936"/><path d="M8 13H32 M8 20H18L24 28H32" fill="none" stroke="#fbf9f4" stroke-width="4"/><circle cx="29" cy="20" r="2.5" fill="#ff927a"/></svg>TillDrift</div>
+<span id="local"></span><button id="lang">简体中文</button></div></header>
+<main class="wrap">
+<div class="intro"><h1 id="title"></h1><div class="controls">
+<select id="sample"></select>
+<input id="file" type="file" accept=".csv,text/csv" hidden>
+<button id="import" class="primary"></button></div></div>
+<p id="note"></p>
+<div id="message" role="alert"></div>
+<div id="panel">
+<div class="layout">
+<section class="card plot">
+<div class="heading"><h2 id="path"></h2><span id="window"></span></div>
+<div id="legend"></div>
+<div id="chart"></div>
+<div class="scrub"><label for="cursor" id="cursorLabel"></label><input id="cursor" type="range" min="0" step="1"><output id="date" for="cursor"></output></div>
+</section>
+<section class="card side">
+<div class="heading"><h2 id="outcome"></h2><span id="units"></span></div>
+<div id="gap"></div><p id="detail"></p>
+<hr>
+<label id="try" for="exclude"></label><select id="exclude"></select>
+<div id="effect" aria-live="polite"></div>
+<button id="apply"></button>
+</section>
+</div>
+<section class="card audit"><div class="heading"><h2 id="ledger"></h2><span id="stats"></span></div>
+<div id="insight"><span id="lead"></span><button id="inspect"></button></div>
+<div class="tabs" id="tabs"></div>
+<div id="trail" hidden><label id="trailLabel" for="lookup"></label> <select id="lookup"></select> <button id="trailCSV"></button></div>
+<p id="hint"></p>
+<div id="grid" tabindex="0" role="region"></div>
+<div id="pager"></div>
+</section>
+</div>
+<details id="guide"><summary id="summary"></summary><div id="help"></div></details>
+<footer><span id="download"></span><div id="downloads"></div></footer>
+</main></body></html>
